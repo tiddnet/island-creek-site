@@ -1,0 +1,5 @@
+private/
+__pycache__/
+*.json.key
+serviceAccount*.json
+.claude/

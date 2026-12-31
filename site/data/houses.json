@@ -1,0 +1,4987 @@
+{
+ "synced": "2026-12-30",
+ "year": 2027,
+ "houses": [
+  {
+   "lot": 1,
+   "address": "39200 Island Creek Dr",
+   "name": "Island Sun",
+   "countyBeds": 3,
+   "countyBaths": 2.0,
+   "sqft": 1987,
+   "built": 1994,
+   "lat": 35.368571,
+   "lon": -75.502907,
+   "listing": {
+    "title": "Island Sun",
+    "manager": "Hatteras Realty",
+    "url": "https://www.hatterasrealty.com/hatteras-realty-rentals/avic1-island-sun-1-i/",
+    "image": "https://gallery.streamlinevrs.com/stl-default-images/3562/home/976913/1760096714_image.jpeg",
+    "beds": 3,
+    "baths": 3.0,
+    "sleeps": 9.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 56.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-30",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-03",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-01",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-08",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-15",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-22",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-29",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-05",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-12",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-19",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-26",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-03",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-31",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-07",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-14",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-21",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-28",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-04",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-11",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-18",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-30",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-11-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-11-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-11-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-11-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-04",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-11",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-18",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    }
+   ]
+  },
+  {
+   "lot": 2,
+   "address": "39202 Island Creek Dr",
+   "name": "Island Blast",
+   "countyBeds": 3,
+   "countyBaths": 2.0,
+   "sqft": 1712,
+   "built": 1993,
+   "lat": 35.368752,
+   "lon": -75.502841,
+   "listing": {
+    "title": "Island Blast",
+    "manager": "Surf or Sound",
+    "url": "https://www.surforsound.com/hatteras-vacation-rental/property/1006",
+    "image": "https://stbeaconospublicprod.blob.core.windows.net/media/homes/1006/000-7494b15f-06df-4504-9740-31b72e54ed14.jpg",
+    "beds": 3,
+    "baths": 2.0,
+    "sleeps": 9.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 55.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": false,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-09",
+     "open": false,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-16",
+     "open": false,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-23",
+     "open": false,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-30",
+     "open": false,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-06",
+     "open": false,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-13",
+     "open": false,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-20",
+     "open": false,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-27",
+     "open": false,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-06",
+     "open": false,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-13",
+     "open": false,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-20",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-27",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-03",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-10",
+     "open": false,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-01",
+     "open": true,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-08",
+     "open": true,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-15",
+     "open": false,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-22",
+     "open": false,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-29",
+     "open": false,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-05",
+     "open": true,
+     "rate": 3179,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-12",
+     "open": true,
+     "rate": 3669,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-19",
+     "open": true,
+     "rate": 4159,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-26",
+     "open": true,
+     "rate": 4159,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-03",
+     "open": true,
+     "rate": 4404,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-10",
+     "open": true,
+     "rate": 4649,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-17",
+     "open": false,
+     "rate": 4649,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-24",
+     "open": true,
+     "rate": 4649,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-31",
+     "open": false,
+     "rate": 4404,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-07",
+     "open": false,
+     "rate": 3914,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-14",
+     "open": false,
+     "rate": 3056,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-21",
+     "open": true,
+     "rate": 2199,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-28",
+     "open": true,
+     "rate": 1709,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-04",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-11",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-18",
+     "open": false,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": true,
+     "rate": 1709,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-02",
+     "open": true,
+     "rate": 1709,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-09",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-16",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-30",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-04",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-11",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-18",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-25",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    }
+   ]
+  },
+  {
+   "lot": 3,
+   "address": "39204 Island Creek Dr",
+   "name": "Island Breeze",
+   "countyBeds": 3,
+   "countyBaths": 2.0,
+   "sqft": 1536,
+   "built": 1991,
+   "lat": 35.368928,
+   "lon": -75.502589,
+   "listing": {
+    "title": "Island Breeze Avon",
+    "manager": "Surf or Sound",
+    "url": "https://www.surforsound.com/hatteras-vacation-rental/property/1182",
+    "image": "https://stbeaconospublicprod.blob.core.windows.net/media/homes/1182/000-87056058-2fd8-4048-86b7-b6b305b9ad47.jpg",
+    "beds": 3,
+    "baths": 2.0,
+    "sleeps": 9.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 112.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-09",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-16",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-23",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-30",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-06",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-13",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-27",
+     "open": true,
+     "rate": 1954,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-03",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-01",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-08",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-15",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-22",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-29",
+     "open": true,
+     "rate": 2934,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-05",
+     "open": true,
+     "rate": 3301,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-12",
+     "open": true,
+     "rate": 3669,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-19",
+     "open": true,
+     "rate": 4036,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-26",
+     "open": true,
+     "rate": 4281,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-03",
+     "open": true,
+     "rate": 4281,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-10",
+     "open": true,
+     "rate": 4281,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-17",
+     "open": true,
+     "rate": 4281,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-31",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-07",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-14",
+     "open": true,
+     "rate": 3056,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-21",
+     "open": true,
+     "rate": 2321,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-28",
+     "open": true,
+     "rate": 1954,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-04",
+     "open": true,
+     "rate": 1709,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-11",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-18",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-30",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-04",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-11",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-18",
+     "open": true,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-25",
+     "open": true,
+     "rate": 974,
+     "allIn": true
+    }
+   ]
+  },
+  {
+   "lot": 4,
+   "address": "39206 Island Creek Dr",
+   "name": "Island Squall",
+   "countyBeds": 3,
+   "countyBaths": 2.0,
+   "sqft": 1444,
+   "built": 1991,
+   "lat": 35.369002,
+   "lon": -75.502428,
+   "listing": {
+    "title": "Island Squall",
+    "manager": "Hatteras Realty",
+    "url": "https://www.hatterasrealty.com/hatteras-realty-rentals/avic4-island-squall-4-i/",
+    "image": "https://gallery.streamlinevrs.com/stl-default-images/3562/home/977210/1760098992_image.jpeg",
+    "beds": 3,
+    "baths": 2.0,
+    "sleeps": 7.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 165.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-30",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-13",
+     "open": true,
+     "rate": 1446,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-20",
+     "open": true,
+     "rate": 1902,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-27",
+     "open": true,
+     "rate": 1902,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-03",
+     "open": true,
+     "rate": 1902,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-10",
+     "open": true,
+     "rate": 1902,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-01",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-08",
+     "open": true,
+     "rate": 2350,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-15",
+     "open": true,
+     "rate": 3166,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-22",
+     "open": true,
+     "rate": 3299,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-29",
+     "open": true,
+     "rate": 3916,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-05",
+     "open": true,
+     "rate": 4298,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-12",
+     "open": true,
+     "rate": 4298,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-19",
+     "open": true,
+     "rate": 4666,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-26",
+     "open": true,
+     "rate": 5063,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-03",
+     "open": true,
+     "rate": 5063,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-10",
+     "open": true,
+     "rate": 5063,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-17",
+     "open": true,
+     "rate": 5063,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-24",
+     "open": true,
+     "rate": 5063,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-31",
+     "open": true,
+     "rate": 5063,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-07",
+     "open": true,
+     "rate": 5063,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-14",
+     "open": true,
+     "rate": 3504,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-21",
+     "open": true,
+     "rate": 3210,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-28",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-04",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-11",
+     "open": true,
+     "rate": 3291,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-18",
+     "open": true,
+     "rate": 3291,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": true,
+     "rate": 3291,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-02",
+     "open": true,
+     "rate": 3108,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-09",
+     "open": true,
+     "rate": 3108,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-16",
+     "open": true,
+     "rate": 1932,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-30",
+     "open": true,
+     "rate": 1932,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 1932,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 1932,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 1932,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": true,
+     "rate": 1932,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-04",
+     "open": true,
+     "rate": 1932,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-11",
+     "open": true,
+     "rate": 1932,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-18",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    }
+   ]
+  },
+  {
+   "lot": 5,
+   "address": "39208 Island Creek Dr",
+   "name": "Island Gale",
+   "countyBeds": 3,
+   "countyBaths": 2.0,
+   "sqft": 2112,
+   "built": 1992,
+   "lat": 35.369096,
+   "lon": -75.502273,
+   "listing": {
+    "title": "Island Gale",
+    "manager": "Hatteras Realty",
+    "url": "https://www.hatterasrealty.com/hatteras-realty-rentals/avic5-island-gale-5-i/",
+    "image": "https://gallery.streamlinevrs.com/stl-default-images/3562/home/976929/1760096847_image.jpeg",
+    "beds": 4,
+    "baths": 2.5,
+    "sleeps": 8.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 54.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": true,
+     "rate": 2129,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-09",
+     "open": true,
+     "rate": 2117,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-16",
+     "open": true,
+     "rate": 2117,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-23",
+     "open": true,
+     "rate": 2117,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-30",
+     "open": true,
+     "rate": 2117,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-06",
+     "open": true,
+     "rate": 2117,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-13",
+     "open": true,
+     "rate": 2117,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-20",
+     "open": true,
+     "rate": 2117,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-27",
+     "open": true,
+     "rate": 2117,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-06",
+     "open": true,
+     "rate": 2117,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-13",
+     "open": true,
+     "rate": 2117,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-20",
+     "open": true,
+     "rate": 3454,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-27",
+     "open": true,
+     "rate": 3454,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-03",
+     "open": true,
+     "rate": 3454,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-10",
+     "open": true,
+     "rate": 3454,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-01",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-08",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-15",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-22",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-29",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-05",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-12",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-19",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-26",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-03",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-31",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-07",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-14",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-21",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-28",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-04",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-11",
+     "open": true,
+     "rate": 2749,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-18",
+     "open": true,
+     "rate": 2749,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": true,
+     "rate": 2749,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-02",
+     "open": true,
+     "rate": 2617,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-09",
+     "open": true,
+     "rate": 2617,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-30",
+     "open": true,
+     "rate": 2470,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 2470,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 2470,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 2470,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": true,
+     "rate": 2470,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-04",
+     "open": true,
+     "rate": 2470,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-11",
+     "open": true,
+     "rate": 2470,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-18",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    }
+   ]
+  },
+  {
+   "lot": 6,
+   "address": "39211 Island Creek Dr",
+   "name": "Island Magic",
+   "countyBeds": 3,
+   "countyBaths": 2.0,
+   "sqft": 1756,
+   "built": 1992,
+   "lat": 35.36864,
+   "lon": -75.501857,
+   "listing": {
+    "title": "Island Magic",
+    "manager": "Surf or Sound",
+    "url": "https://www.surforsound.com/hatteras-vacation-rental/property/1117",
+    "image": "https://stbeaconospublicprod.blob.core.windows.net/media/homes/1117/000-57c55bbf-73d0-4bd6-bb4d-f32081235c6b.jpg",
+    "beds": 3,
+    "baths": 2.5,
+    "sleeps": 7.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 246.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-30",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-20",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-27",
+     "open": true,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-08",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-15",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-22",
+     "open": true,
+     "rate": 1709,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-29",
+     "open": true,
+     "rate": 1954,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-05",
+     "open": true,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-12",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-19",
+     "open": true,
+     "rate": 2689,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-26",
+     "open": true,
+     "rate": 2689,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-03",
+     "open": true,
+     "rate": 2689,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-10",
+     "open": true,
+     "rate": 2811,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-24",
+     "open": true,
+     "rate": 2811,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-31",
+     "open": true,
+     "rate": 2811,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-07",
+     "open": true,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-14",
+     "open": true,
+     "rate": 2076,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-21",
+     "open": true,
+     "rate": 1709,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-28",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-04",
+     "open": true,
+     "rate": 1341,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-11",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-18",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": true,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-30",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-04",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-11",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-18",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    }
+   ]
+  },
+  {
+   "lot": 7,
+   "address": "39207 Island Creek Dr",
+   "name": "Island Obsession",
+   "countyBeds": 3,
+   "countyBaths": 2.0,
+   "sqft": 1398,
+   "built": 1991,
+   "lat": 35.368721,
+   "lon": -75.502361,
+   "listing": {
+    "title": "Island Obsession",
+    "manager": "Seaside Vacations",
+    "url": "https://www.outerbanksvacations.com/vacation-rentals/8310-island-obsession",
+    "image": "https://images.rezfusion.com?optimize=true&rotate=true&quality=70&width=1600&source=https%3A//gallery.streamlinevrs.com/units-gallery/00/0B/AF/image_165110114.jpeg&settings=default",
+    "beds": 3,
+    "baths": 2.0,
+    "sleeps": null,
+    "pool": false,
+    "hotTub": false,
+    "pets": false,
+    "feetToSound": 186.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-30",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-06",
+     "open": true,
+     "rate": 1871,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-13",
+     "open": true,
+     "rate": 1885,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-27",
+     "open": true,
+     "rate": 2168,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-03",
+     "open": true,
+     "rate": 2230,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-17",
+     "open": true,
+     "rate": 2460,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-24",
+     "open": true,
+     "rate": 2418,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-01",
+     "open": true,
+     "rate": 2456,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-08",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-15",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-22",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-29",
+     "open": true,
+     "rate": 3146,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-05",
+     "open": true,
+     "rate": 3320,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-12",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-19",
+     "open": true,
+     "rate": 4027,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-26",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-03",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-17",
+     "open": true,
+     "rate": 3986,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-24",
+     "open": true,
+     "rate": 3992,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-31",
+     "open": true,
+     "rate": 4033,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-07",
+     "open": true,
+     "rate": 3698,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-14",
+     "open": true,
+     "rate": 3392,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-21",
+     "open": true,
+     "rate": 2863,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-28",
+     "open": true,
+     "rate": 2777,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-04",
+     "open": true,
+     "rate": 2663,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-11",
+     "open": true,
+     "rate": 2679,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-18",
+     "open": true,
+     "rate": 2536,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": true,
+     "rate": 2321,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-02",
+     "open": true,
+     "rate": 2356,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-09",
+     "open": true,
+     "rate": 2423,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-16",
+     "open": true,
+     "rate": 2334,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-30",
+     "open": true,
+     "rate": 2642,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 2109,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 2030,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 2392,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-04",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-11",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-18",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    }
+   ]
+  },
+  {
+   "lot": 8,
+   "address": "39203 Island Creek Dr",
+   "name": "Island Attitude",
+   "countyBeds": 3,
+   "countyBaths": 2.0,
+   "sqft": 1532,
+   "built": 1992,
+   "lat": 35.368563,
+   "lon": -75.502544,
+   "listing": {
+    "title": "Island Winds",
+    "manager": "Surf or Sound",
+    "url": "https://www.surforsound.com/hatteras-vacation-rental/property/1011",
+    "image": "https://stbeaconospublicprod.blob.core.windows.net/media/homes/1011/000-a35a6d39-19c7-42ac-a997-1a2657f228eb.jpg",
+    "beds": 3,
+    "baths": 2.0,
+    "sleeps": 9.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 148.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-09",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-16",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-23",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-30",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-06",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-13",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-20",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-27",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-06",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-13",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-20",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-27",
+     "open": false,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-03",
+     "open": false,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-10",
+     "open": false,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": 1709,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": 2199,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-01",
+     "open": false,
+     "rate": 2199,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-08",
+     "open": true,
+     "rate": 1954,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-15",
+     "open": false,
+     "rate": 2199,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-22",
+     "open": false,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-29",
+     "open": false,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-05",
+     "open": true,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-12",
+     "open": false,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-19",
+     "open": false,
+     "rate": 2689,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-26",
+     "open": true,
+     "rate": 2689,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-03",
+     "open": true,
+     "rate": 2934,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-10",
+     "open": true,
+     "rate": 2934,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-17",
+     "open": true,
+     "rate": 2934,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-24",
+     "open": true,
+     "rate": 2934,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-31",
+     "open": true,
+     "rate": 2934,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-07",
+     "open": true,
+     "rate": 2689,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-14",
+     "open": true,
+     "rate": 1954,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-21",
+     "open": true,
+     "rate": 1586,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-28",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-04",
+     "open": true,
+     "rate": 1341,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-11",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-18",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-02",
+     "open": true,
+     "rate": 2076,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-09",
+     "open": true,
+     "rate": 2076,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-16",
+     "open": true,
+     "rate": 2076,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-23",
+     "open": true,
+     "rate": 2076,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-30",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": false,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-04",
+     "open": false,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-11",
+     "open": false,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-18",
+     "open": false,
+     "rate": 851,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-25",
+     "open": false,
+     "rate": 851,
+     "allIn": true
+    }
+   ]
+  },
+  {
+   "lot": 9,
+   "address": "39210 Island Creek Dr",
+   "name": "Island Tempest",
+   "countyBeds": 3,
+   "countyBaths": 3.5,
+   "sqft": 2026,
+   "built": 2001,
+   "lat": 35.369079,
+   "lon": -75.50207,
+   "listing": null,
+   "weeks": []
+  },
+  {
+   "lot": 10,
+   "address": "39212 Island Creek Dr",
+   "name": "Island Sky",
+   "countyBeds": 4,
+   "countyBaths": 4.5,
+   "sqft": 2064,
+   "built": 2001,
+   "lat": 35.369134,
+   "lon": -75.501884,
+   "listing": {
+    "title": "Island Sky",
+    "manager": "Surf or Sound",
+    "url": "https://www.surforsound.com/hatteras-vacation-rental/property/1142",
+    "image": "https://stbeaconospublicprod.blob.core.windows.net/media/homes/1142/000-3e253b05-3673-44df-9e0a-6c3608d0c29c.jpg",
+    "beds": 4,
+    "baths": 3.5,
+    "sleeps": 8.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 99.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-30",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-03",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-08",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-15",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-22",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-29",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-05",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-12",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-19",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-03",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-24",
+     "open": true,
+     "rate": 4894,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-31",
+     "open": true,
+     "rate": 4894,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-07",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-14",
+     "open": true,
+     "rate": 3424,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-21",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-28",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-04",
+     "open": true,
+     "rate": 2444,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-11",
+     "open": true,
+     "rate": 2199,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-18",
+     "open": true,
+     "rate": 1954,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-30",
+     "open": true,
+     "rate": 2934,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-04",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-11",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-18",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    }
+   ]
+  },
+  {
+   "lot": 11,
+   "address": "39214 Island Creek Ct",
+   "name": "Island Star",
+   "countyBeds": 4,
+   "countyBaths": 3.5,
+   "sqft": 2234,
+   "built": 1997,
+   "lat": 35.369232,
+   "lon": -75.501735,
+   "listing": {
+    "title": "Island Star",
+    "manager": "Hatteras Realty",
+    "url": "https://www.hatterasrealty.com/hatteras-realty-rentals/avic11-island-star-11-i/",
+    "image": "https://gallery.streamlinevrs.com/stl-default-images/3562/home/977196/1760098855_image.jpeg",
+    "beds": 4,
+    "baths": 3.5,
+    "sleeps": 8.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 112.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-30",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-20",
+     "open": true,
+     "rate": 2639,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-03",
+     "open": true,
+     "rate": 2639,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-01",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-08",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-15",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-22",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-29",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-05",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-12",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-19",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-26",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-03",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-31",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-07",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-14",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-21",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-28",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-04",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-11",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-18",
+     "open": true,
+     "rate": 2278,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-09",
+     "open": true,
+     "rate": 2212,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-30",
+     "open": true,
+     "rate": 2271,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 2271,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 2271,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 2271,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": true,
+     "rate": 2271,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-04",
+     "open": true,
+     "rate": 2271,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-11",
+     "open": true,
+     "rate": 2271,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-18",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    }
+   ]
+  },
+  {
+   "lot": 12,
+   "address": "39216 Island Creek Ct",
+   "name": "Island Mist",
+   "countyBeds": 4,
+   "countyBaths": 2.5,
+   "sqft": 1980,
+   "built": 1998,
+   "lat": 35.369332,
+   "lon": -75.501604,
+   "listing": {
+    "title": "Island Mist",
+    "manager": "Surf or Sound",
+    "url": "https://www.surforsound.com/hatteras-vacation-rental/property/1215",
+    "image": "https://stbeaconospublicprod.blob.core.windows.net/media/homes/1215/000-08ad71d4-b91c-4224-8f2a-5610797b8057.jpg",
+    "beds": 4,
+    "baths": 4.5,
+    "sleeps": 11.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": false,
+    "feetToSound": 143.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-09",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-16",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-23",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-30",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-06",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-20",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-27",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-06",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-13",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-20",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-27",
+     "open": true,
+     "rate": 2199,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-01",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-08",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-22",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-29",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-05",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-26",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-03",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-17",
+     "open": true,
+     "rate": 4404,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-31",
+     "open": true,
+     "rate": 4159,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-07",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-14",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-21",
+     "open": true,
+     "rate": 2689,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-28",
+     "open": true,
+     "rate": 2199,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-04",
+     "open": true,
+     "rate": 1954,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-11",
+     "open": true,
+     "rate": 1709,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-18",
+     "open": true,
+     "rate": 1709,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-09",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-30",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": true,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-04",
+     "open": true,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-11",
+     "open": true,
+     "rate": 974,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-18",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-25",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    }
+   ]
+  },
+  {
+   "lot": 13,
+   "address": "39218 Island Creek Ct",
+   "name": "Island Gust",
+   "countyBeds": 4,
+   "countyBaths": 2.5,
+   "sqft": 2209,
+   "built": 1998,
+   "lat": 35.369493,
+   "lon": -75.501515,
+   "listing": {
+    "title": "Island Gust",
+    "manager": "Hatteras Realty",
+    "url": "https://www.hatterasrealty.com/hatteras-realty-rentals/avic13-island-gust-13-i/",
+    "image": "https://gallery.streamlinevrs.com/stl-default-images/3562/home/976922/1760096750_image.jpeg",
+    "beds": 4,
+    "baths": 4.5,
+    "sleeps": 8.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 120.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-30",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-06",
+     "open": true,
+     "rate": 2925,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-13",
+     "open": true,
+     "rate": 2925,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-20",
+     "open": true,
+     "rate": 2925,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-27",
+     "open": true,
+     "rate": 2925,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-03",
+     "open": true,
+     "rate": 3182,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-01",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-08",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-15",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-22",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-29",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-05",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-12",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-19",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-26",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-03",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-31",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-07",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-14",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-21",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-28",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-04",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-11",
+     "open": true,
+     "rate": 3366,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-18",
+     "open": true,
+     "rate": 3366,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-09",
+     "open": true,
+     "rate": 3182,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-30",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 2448,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 2448,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 2448,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": true,
+     "rate": 2448,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-04",
+     "open": true,
+     "rate": 2080,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-11",
+     "open": true,
+     "rate": 2080,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-18",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    }
+   ]
+  },
+  {
+   "lot": 14,
+   "address": "39220 Island Creek Ct",
+   "name": "Island Storm",
+   "countyBeds": 4,
+   "countyBaths": 2.5,
+   "sqft": 2208,
+   "built": 1997,
+   "lat": 35.369643,
+   "lon": -75.501463,
+   "listing": {
+    "title": "Island Storm",
+    "manager": "Surf or Sound",
+    "url": "https://www.surforsound.com/hatteras-vacation-rental/property/1073",
+    "image": "https://stbeaconospublicprod.blob.core.windows.net/media/homes/1073/000-5e650b9d-b948-4e79-b6cb-a968e5c5fdd4.jpg",
+    "beds": 4,
+    "baths": 4.5,
+    "sleeps": 8.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 107.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-30",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-02-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-03",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-01",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-08",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-15",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-22",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-29",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-05",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-12",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-19",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-26",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-03",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-31",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-07",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-14",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-21",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-28",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-04",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-11",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-18",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-30",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-11-06",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-11-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-11-20",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-11-27",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-04",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-11",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-18",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-12-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    }
+   ]
+  },
+  {
+   "lot": 15,
+   "address": "39222 Island Creek Ct",
+   "name": "Island Thunder",
+   "countyBeds": 4,
+   "countyBaths": 3.5,
+   "sqft": 2032,
+   "built": 2001,
+   "lat": 35.36979,
+   "lon": -75.5014,
+   "listing": {
+    "title": "Island Thunder",
+    "manager": "Resort Realty",
+    "url": "https://www.resortrealty.com/booking/island-thunder/7522",
+    "image": "https://gallery.streamlinevrs.com/stl-default-images/1538/home/1109923/1788991285_image.jpeg",
+    "beds": 4,
+    "baths": 4.5,
+    "sleeps": 8.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 67.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": true,
+     "rate": 1521,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-09",
+     "open": true,
+     "rate": 1521,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-16",
+     "open": true,
+     "rate": 1521,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-23",
+     "open": true,
+     "rate": 1521,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-30",
+     "open": true,
+     "rate": 1743,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-06",
+     "open": true,
+     "rate": 1743,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-13",
+     "open": true,
+     "rate": 1743,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-20",
+     "open": true,
+     "rate": 1743,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-27",
+     "open": true,
+     "rate": 1743,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-06",
+     "open": true,
+     "rate": 1743,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-13",
+     "open": true,
+     "rate": 1743,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-20",
+     "open": true,
+     "rate": 2296,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-27",
+     "open": true,
+     "rate": 2296,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-03",
+     "open": true,
+     "rate": 2177,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-10",
+     "open": true,
+     "rate": 2177,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-01",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-08",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-15",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-22",
+     "open": true,
+     "rate": 3138,
+     "allIn": true
+    },
+    {
+     "week": "2027-05-29",
+     "open": true,
+     "rate": 3301,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-05",
+     "open": true,
+     "rate": 4208,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-12",
+     "open": true,
+     "rate": 4374,
+     "allIn": true
+    },
+    {
+     "week": "2027-06-19",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-26",
+     "open": true,
+     "rate": 5880,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-03",
+     "open": true,
+     "rate": 5880,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-10",
+     "open": true,
+     "rate": 5880,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-17",
+     "open": true,
+     "rate": 5880,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-24",
+     "open": true,
+     "rate": 5909,
+     "allIn": true
+    },
+    {
+     "week": "2027-07-31",
+     "open": true,
+     "rate": 6011,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-07",
+     "open": true,
+     "rate": 4513,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-14",
+     "open": true,
+     "rate": 4122,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-21",
+     "open": true,
+     "rate": 3994,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-28",
+     "open": true,
+     "rate": 3310,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-04",
+     "open": true,
+     "rate": 3114,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-11",
+     "open": true,
+     "rate": 2959,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-18",
+     "open": true,
+     "rate": 2462,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-09",
+     "open": true,
+     "rate": 2479,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-16",
+     "open": true,
+     "rate": 3801,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-23",
+     "open": true,
+     "rate": 3807,
+     "allIn": true
+    },
+    {
+     "week": "2027-10-30",
+     "open": true,
+     "rate": 1827,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 1827,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 1827,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 2226,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": true,
+     "rate": 1854,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-04",
+     "open": true,
+     "rate": 1854,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-11",
+     "open": true,
+     "rate": 1854,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-18",
+     "open": true,
+     "rate": 2245,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-25",
+     "open": true,
+     "rate": 2335,
+     "allIn": true
+    }
+   ]
+  },
+  {
+   "lot": 16,
+   "address": "39221 Island Creek Ct",
+   "name": "Island Dawn",
+   "countyBeds": 4,
+   "countyBaths": 4.5,
+   "sqft": 2016,
+   "built": 2001,
+   "lat": 35.369688,
+   "lon": -75.501034,
+   "listing": {
+    "title": "Island Dawn",
+    "manager": "Surf or Sound",
+    "url": "https://www.surforsound.com/hatteras-vacation-rental/property/1196",
+    "image": "https://stbeaconospublicprod.blob.core.windows.net/media/homes/1196/000-98acd4ef-e6bb-44d0-8581-29291ded287e.jpg",
+    "beds": 4,
+    "baths": 4.5,
+    "sleeps": 9.0,
+    "pool": true,
+    "hotTub": true,
+    "pets": true,
+    "feetToSound": 129.0
+   },
+   "weeks": [
+    {
+     "week": "2027-01-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-01-09",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-16",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-23",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-01-30",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-06",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-13",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-20",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-02-27",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-06",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-13",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-03-20",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-03-27",
+     "open": true,
+     "rate": 1464,
+     "allIn": true
+    },
+    {
+     "week": "2027-04-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-04-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-01",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-08",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-15",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-22",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-05-29",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-05",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-12",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-19",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-06-26",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-03",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-10",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-17",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-07-24",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-07",
+     "open": true,
+     "rate": 3914,
+     "allIn": true
+    },
+    {
+     "week": "2027-08-14",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-21",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-08-28",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-04",
+     "open": true,
+     "rate": 1709,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-11",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-09-18",
+     "open": true,
+     "rate": 1709,
+     "allIn": true
+    },
+    {
+     "week": "2027-09-25",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-02",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-09",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-16",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-23",
+     "open": false,
+     "rate": null,
+     "allIn": false
+    },
+    {
+     "week": "2027-10-30",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-06",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-13",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-20",
+     "open": true,
+     "rate": 1219,
+     "allIn": true
+    },
+    {
+     "week": "2027-11-27",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-04",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-11",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-18",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    },
+    {
+     "week": "2027-12-25",
+     "open": true,
+     "rate": 1096,
+     "allIn": true
+    }
+   ]
+  }
+ ]
+}
