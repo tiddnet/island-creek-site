@@ -10,21 +10,7 @@
 <body>
 <main>
 <section class="hero">
-  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#082a40"/><stop offset=".55" stop-color="#2d6a78"/><stop offset=".82" stop-color="#f08a63"/><stop offset="1" stop-color="#ffc46b"/></linearGradient>
-      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9785f"/><stop offset=".18" stop-color="#1b6b72"/><stop offset="1" stop-color="#04202b"/></linearGradient>
-    </defs>
-    <rect width="1440" height="560" fill="url(#sky)"/>
-    <circle cx="1040" cy="520" r="92" fill="#ffe0a3"/>
-    <rect y="545" width="1440" height="355" fill="url(#sea)"/>
-    <g stroke="#ffd9a0" stroke-linecap="round" opacity=".55" stroke-width="4">
-      <path d="M965 566h150M990 592h100M940 622h120M1080 622h60M1000 658h90M960 700h50M1050 700h70"/>
-    </g>
-    <g class="sail"><path d="M905 545 930 400Q985 450 978 532Z" fill="#ff7452"/><path d="M930 400 925 560" stroke="#06222e" stroke-width="4"/><path d="M890 562h86l-14 9h-60Z" fill="#06222e"/></g>
-    <g class="sail"><path d="M1190 590 1225 385Q1302 452 1290 572Z" fill="#dff3ef"/><path d="M1225 385 1218 610" stroke="#06222e" stroke-width="5"/><path d="M1225 470 1292 500" stroke="#0d8f86" stroke-width="9"/><path d="M1165 612h132l-22 13h-92Z" fill="#06222e"/></g>
-    <g class="sail"><path d="M760 548 772 488Q798 508 794 543Z" fill="#ffc46b"/><path d="M748 556h58l-9 6h-40Z" fill="#06222e"/></g>
-  </svg>
+  <img class="hero-photo" src="https://gallery.streamlinevrs.com/stl-default-images/1538/home/1109923/1788991285_image.jpeg" alt="Island Thunder, a cedar-shake house on the Pamlico Sound, under a blue sky">
   <div class="wrap">
     <p class="eyebrow">Avon · Hatteras Island · Pamlico Sound</p>
     <h1>Rig at home. <em>Launch flat.</em></h1>
@@ -45,7 +31,7 @@
     <div class="wind">
       <div class="panel" id="now"><p>Loading wind…</p></div>
       <div class="panel"><h3>Next 48 hours, mph</h3><div class="bars" id="bars"></div><div class="axis" id="axis"></div>
-        <p class="meta">Green: 15 to 24 mph. Coral: 25 mph and up. Wind data by <a href="https://open-meteo.com/" style="color:#fff">Open-Meteo</a>.</p></div>
+        <p class="meta">Green: 15 to 24 mph. Red: 25 mph and up. Wind data by <a href="https://open-meteo.com/" >Open-Meteo</a>.</p></div>
     </div>
   </div>
 </section>
@@ -63,7 +49,7 @@
   </div>
 </section>
 
-<section id="houses" style="background:#fffdf8">
+<section id="houses" class="alt">
   <div class="wrap">
     <p class="eyebrow">The neighborhood</p>
     <h2>All sixteen houses</h2>
@@ -90,7 +76,7 @@
     <p style="max-width:60ch">A week of long distance, slalom, freestyle and light-wind racing on the sound behind OceanAir Sports, 39450 NC Highway 12, with the day's events chosen by the forecast. Dates and schedule are the organizers' and can change.</p>
     <p id="event-open"></p>
     <div class="actions">
-      <a class="btn" style="background:#06222e;color:#fff" href="https://oceanairsports.com/pages/obx-wind" target="_blank" rel="noopener">Register with OceanAir Sports</a>
+      <a class="btn" style="background:#fff;color:var(--sound)" href="https://oceanairsports.com/pages/obx-wind" target="_blank" rel="noopener">Register with OceanAir Sports</a>
       <a class="btn ghost" href="#houses" id="event-houses">Find a house that week</a>
     </div>
   </div>

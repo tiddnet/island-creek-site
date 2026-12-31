@@ -45,7 +45,7 @@ function drawMap(week, shown) {
   const x = (lon) => 130 + ((lon - a) / (b - a)) * 800;
   const y = (lat) => 400 - ((lat - c) / (d - c)) * 340;
   $("#map").innerHTML =
-    `<rect width="92" height="460" rx="12" fill="#cfe8ee"/><text transform="translate(50 300) rotate(-90)">PAMLICO SOUND</text>` +
+    `<rect width="92" height="460" rx="12" fill="#cfe3f2"/><text transform="translate(50 300) rotate(-90)">PAMLICO SOUND</text>` +
     data.houses.map((h, i) => {
       const closed = week ? !weekOf(h, week)?.open : !shown.includes(h);
       return `<a href="house.html?lot=${h.lot}" class="${closed ? "closed" : ""}" aria-label="Lot ${h.lot}, ${esc(h.name)}">
@@ -98,5 +98,5 @@ try {
     `<i class="${v >= 25 ? "big" : v >= 15 ? "go" : ""}" style="height:${(v / max) * 100}%" title="${new Date(hourly.time[i]).toLocaleString("en-US", { weekday: "short", hour: "numeric" })}: ${Math.round(v)} mph"></i>`).join("");
   $("#axis").innerHTML = [0, 12, 24, 36, 47].map((i) => `<span>${new Date(hourly.time[i]).toLocaleString("en-US", { weekday: "short", hour: "numeric" })}</span>`).join("");
 } catch {
-  $("#now").innerHTML = `<p>Wind is unavailable right now. Check the <a style="color:#fff" href="https://forecast.weather.gov/MapClick.php?lat=35.369&lon=-75.502">National Weather Service forecast</a>.</p>`;
+  $("#now").innerHTML = `<p>Wind is unavailable right now. Check the <a href="https://forecast.weather.gov/MapClick.php?lat=35.369&lon=-75.502">National Weather Service forecast</a>.</p>`;
 }
