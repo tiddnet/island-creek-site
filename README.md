@@ -47,7 +47,8 @@ into this repo, so `private/` must stay out of git.
 
 ## Known limits
 
-- The new Firestore rules have not been run against an emulator or live.
+- The new Firestore rules pass the portal's emulator tests but have not been
+  published or used live.
 - Public reads use the same free quota as the portal.
 - Listing data is a snapshot until the sync is run again.
 - Listing photos are hotlinked from the property managers.
